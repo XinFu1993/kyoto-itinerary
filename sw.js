@@ -1,5 +1,5 @@
 /* Kyoto itinerary — network-first so updates reach phones without manual clear */
-var CACHE = 'kyoto-static-v51';
+var CACHE = 'kyoto-static-v52';
 /* Do not precache overview images — avoids double-download on first visit */
 var ASSETS = [
   './',
