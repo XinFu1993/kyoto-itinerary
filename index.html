@@ -537,8 +537,16 @@ html[data-theme="dark"] {
 html[data-theme="dark"] body {
   background-image: radial-gradient(rgba(240, 230, 216, 0.06) 1px, transparent 1px);
 }
-.theme-toggle {
+.header-actions {
   margin: 8px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.theme-toggle,
+.excel-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -551,6 +559,7 @@ html[data-theme="dark"] body {
   font-size: 0.8rem;
   font-weight: 700;
   cursor: pointer;
+  text-decoration: none;
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
 }
@@ -645,7 +654,10 @@ html[data-theme="dark"] body {
   <header class="header" id="app-header">
     <h1>京都 7天6夜自由行</h1>
     <p class="hotel">都城市酒店｜近鐵京都站</p>
-    <button type="button" class="theme-toggle" id="theme-toggle">暗色模式</button>
+    <div class="header-actions">
+      <button type="button" class="theme-toggle" id="theme-toggle">暗色模式</button>
+      <a class="excel-btn" href="./%E4%BA%AC%E9%83%BD7%E5%A4%A96%E5%A4%9C%E8%A1%8C%E7%A8%8B%E8%A6%8F%E5%8A%83%E8%A1%A8_V1.xlsx" download="京都7天6夜行程規劃表_V1.xlsx">行程excel</a>
+    </div>
     <div class="ledger-entry">
       <a class="ledger-btn" href="https://app.lightsplit.com/g/weYYTxHfVBykxisafQ7p1m" target="_blank" rel="noopener noreferrer">開啟 Lightsplit 分帳</a>
       <a class="ledger-btn" href="https://guest-ui.west-qr.com/#/packages/login/signUp" target="_blank" rel="noopener noreferrer">Haruka車票</a>

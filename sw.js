@@ -1,5 +1,5 @@
 /* Kyoto itinerary — network-first so updates reach phones without manual clear */
-var CACHE = 'kyoto-static-v56';
+var CACHE = 'kyoto-static-v57';
 /* Do not precache overview images — avoids double-download on first visit */
 var ASSETS = [
   './',
@@ -43,6 +43,7 @@ self.addEventListener('fetch', function (event) {
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.toLowerCase().endsWith('.xlsx')) return;
 
   // HTML / JS / manifest: always try network first, cache for offline
   if (isHtmlRequest(req, url)) {
